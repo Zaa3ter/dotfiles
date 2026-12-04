@@ -2,16 +2,27 @@
 <doublecmd>
   <History>
     <Navigation>
-      <Item Value="/var/cache/pacman/pkg/"/>
-      <Item Value="/run/media/zaater/HonorSuite      /"/>
+      <Item Value="/home/zaater/doc/"/>
+      <Item Value="/home/zaater/doc/notes/"/>
+      <Item Value="/home/zaater/doc/notes/inbox/"/>
       <Item Value="/home/zaater/"/>
+      <Item Value="/home/"/>
+      <Item Value="/home/zaater/media/"/>
+      <Item Value="/home/zaater/downloads/"/>
       <Item Value="/home/zaater/app/"/>
+      <Item Value="/home/zaater/dotfiles/"/>
+      <Item Value="/home/zaater/media/pictures/"/>
+      <Item Value="/home/zaater/media/music/"/>
+      <Item Value="/home/zaater/downloads/SnapTube Audio/"/>
+      <Item Value="/var/cache/pacman/pkg/"/>
+      <Item Value="/var/cache/pacman/"/>
+      <Item Value="/home/zaater/app/SSF@/"/>
+      <Item Value="/var/log/"/>
+      <Item Value="/run/media/zaater/HonorSuite      /"/>
       <Item Value="/home/zaater/Desktop/"/>
       <Item Value="/run/media/zaater/Ventoy/"/>
       <Item Value="/home/zaater/dotfies/"/>
-      <Item Value="/home/"/>
       <Item Value="/home/zaater/app/scripts/"/>
-      <Item Value="/home/zaater/doc/"/>
       <Item Value="/"/>
       <Item Value="/usr/"/>
       <Item Value="/usr/include/"/>
@@ -21,9 +32,12 @@
     <CommandLine/>
     <FileMask>
       <Item Value="*"/>
+      <Item Value="*.*"/>
     </FileMask>
     <VolumeSize/>
-    <CreateDirectories/>
+    <CreateDirectories>
+      <Item Value="SSF@" Tag="0"/>
+    </CreateDirectories>
     <SearchText/>
     <SearchTextPath/>
     <ReplaceText/>

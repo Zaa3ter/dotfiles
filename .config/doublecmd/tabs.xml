@@ -13,30 +13,9 @@
               </Sorting>
             </Sortings>
             <History>
-              <Entry>
+              <Entry Active="True">
                 <FileSource Type="FileSystem"/>
                 <Paths>
-                  <Path Filename="..">/usr/lib/doublecmd/</Path>
-                  <Path Filename="doublecmd">/usr/lib/</Path>
-                  <Path Filename="include">/usr/</Path>
-                  <Path Filename="acl">/usr/include/</Path>
-                  <Path Filename="..">/usr/include/acl/</Path>
-                  <Path Filename="aom">/usr/include/</Path>
-                  <Path Filename="include">/usr/</Path>
-                  <Path Filename="home">/</Path>
-                  <Path Filename="zaater">/home/</Path>
-                  <Path Filename="app">/home/zaater/</Path>
-                  <Path Filename="..">/home/zaater/app/</Path>
-                  <Path Filename="app">/home/zaater/</Path>
-                  <Path Filename="zaater">/home/</Path>
-                  <Path Filename="app">/home/zaater/</Path>
-                  <Path Filename="..">/home/zaater/app/</Path>
-                  <Path Filename="Desktop">/home/zaater/</Path>
-                  <Path Filename="..">/home/zaater/Desktop/</Path>
-                  <Path Filename="doc">/home/zaater/</Path>
-                  <Path Filename="..">/home/zaater/doc/</Path>
-                  <Path Filename="doc">/home/zaater/</Path>
-                  <Path Filename="..">/home/zaater/doc/</Path>
                   <Path Filename="doc">/home/zaater/</Path>
                   <Path Filename="..">/home/zaater/doc/</Path>
                   <Path Filename="dotfies">/home/zaater/</Path>
@@ -64,11 +43,35 @@
                   <Path Filename="Desktop">/home/zaater/</Path>
                   <Path Filename="..">/home/zaater/Desktop/</Path>
                   <Path Filename="app">/home/zaater/</Path>
-                  <Path Filename="battery-warner.sh">/home/zaater/app/</Path>
+                  <Path Filename="..">/home/zaater/app/</Path>
+                  <Path Filename="..">/var/log/</Path>
+                  <Path Filename="..">/var/cache/pacman/pkg/</Path>
+                  <Path Filename="pkg">/var/cache/pacman/</Path>
+                  <Path Filename="..">/var/cache/pacman/pkg/</Path>
+                  <Path Filename="downloads">/home/zaater/</Path>
+                  <Path Filename="SnapTube Audio">/home/zaater/downloads/</Path>
+                  <Path Filename="MARWAN MOUSSA - AFREQYA W AMREKA _ مروان موسى - افريقيا وامريكا(MP3_160K).mp3">/home/zaater/downloads/SnapTube Audio/</Path>
+                  <Path Filename="media">/home/zaater/</Path>
+                  <Path Filename="pictures">/home/zaater/media/</Path>
+                  <Path Filename="..">/home/zaater/media/pictures/</Path>
+                  <Path Filename="..">/home/zaater/media/</Path>
+                  <Path Filename="downloads">/home/zaater/</Path>
+                  <Path Filename="..">/home/zaater/downloads/</Path>
+                  <Path Filename="dotfiles">/home/zaater/</Path>
+                  <Path Filename="..">/home/zaater/dotfiles/</Path>
+                  <Path Filename="app">/home/zaater/</Path>
+                  <Path Filename="..">/home/zaater/app/</Path>
+                  <Path Filename="downloads">/home/zaater/</Path>
+                  <Path Filename="..">/home/zaater/downloads/</Path>
+                  <Path Filename="downloads">/home/zaater/</Path>
+                  <Path Filename="zaater">/home/</Path>
+                  <Path Filename="media">/home/zaater/</Path>
                 </Paths>
               </Entry>
             </History>
-            <ColumnsView/>
+            <ColumnsView>
+              <ColumnsSet>Default</ColumnsSet>
+            </ColumnsView>
           </FileView>
         </Tab>
       </Left>
@@ -89,7 +92,26 @@
                   <Path Filename="..">/usr/lib/doublecmd/</Path>
                   <Path Filename="downloads">/home/zaater/</Path>
                   <Path Filename="zaater">/home/</Path>
-                  <Path Filename="..">/home/zaater/</Path>
+                  <Path Filename="app">/home/zaater/</Path>
+                  <Path Filename="SSF@">/home/zaater/app/</Path>
+                  <Path Filename="..">/home/zaater/app/SSF@/</Path>
+                  <Path Filename="SSF@">/home/zaater/app/</Path>
+                  <Path Filename="..">/home/zaater/app/SSF@/</Path>
+                  <Path Filename="SSF@">/home/zaater/app/</Path>
+                  <Path Filename="..">/home/zaater/app/SSF@/</Path>
+                  <Path Filename="SSF@">/home/zaater/app/</Path>
+                  <Path Filename="SSF2_Readme.txt">/home/zaater/app/SSF@/</Path>
+                  <Path Filename="..">/home/zaater/app/</Path>
+                  <Path Filename="media">/home/zaater/</Path>
+                  <Path Filename="music">/home/zaater/media/</Path>
+                  <Path Filename="..">/home/zaater/media/music/</Path>
+                  <Path Filename="..">/home/zaater/media/</Path>
+                  <Path Filename="doc">/home/zaater/</Path>
+                  <Path Filename="notes">/home/zaater/doc/</Path>
+                  <Path Filename="inbox">/home/zaater/doc/notes/</Path>
+                  <Path Filename="..">/home/zaater/doc/notes/inbox/</Path>
+                  <Path Filename="..">/home/zaater/doc/notes/</Path>
+                  <Path Filename="Control-Automation-Textbook.pdf">/home/zaater/doc/</Path>
                 </Paths>
               </Entry>
             </History>

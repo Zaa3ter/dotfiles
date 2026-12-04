@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<doublecmd DCVersion="1.2.9 gamma">
+<doublecmd DCVersion="1.2.11 gamma">
   <Hotkeys Version="71">
     <Form Name="Main">
       <Hotkey>
@@ -421,6 +421,11 @@
       <Hotkey>
         <Shortcut>Shift+L</Shortcut>
         <Command>cm_OpenVirtualFileSystemList</Command>
+      </Hotkey>
+      <Hotkey>
+        <Shortcut>E</Shortcut>
+        <Command>cm_ExtractFiles</Command>
+        <Param>ExtractHere</Param>
       </Hotkey>
       <Hotkey>
         <Shortcut>Del</Shortcut>

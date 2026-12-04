@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<doublecmd DCVersion="1.2.9 gamma" ConfigVersion="16">
+<doublecmd DCVersion="1.2.11 gamma" ConfigVersion="16">
   <Toolbars>
     <MainToolbar>
       <Row>
@@ -160,11 +160,11 @@
     <Position Save="True">
       <Left>80</Left>
       <Top>48</Top>
-      <Width>800</Width>
-      <Height>480</Height>
+      <Width>1366</Width>
+      <Height>743</Height>
       <PixelsPerInch>96</PixelsPerInch>
       <Maximized>True</Maximized>
-      <Splitter>50</Splitter>
+      <Splitter>50.0367917586461</Splitter>
     </Position>
   </MainWindow>
   <Language>
@@ -231,11 +231,11 @@
       <RunInTerminal>False</RunInTerminal>
       <KeepTerminalOpen>False</KeepTerminalOpen>
     </Viewer>
-    <Editor Enabled="False">
-      <Path/>
+    <Editor Enabled="True">
+      <Path>nvim</Path>
       <Parameters/>
-      <RunInTerminal>False</RunInTerminal>
-      <KeepTerminalOpen>False</KeepTerminalOpen>
+      <RunInTerminal>True</RunInTerminal>
+      <KeepTerminalOpen>True</KeepTerminalOpen>
     </Editor>
     <Differ Enabled="False">
       <Path/>
@@ -514,7 +514,7 @@
     <GridHorzLine>False</GridHorzLine>
     <ShowWarningMessages>True</ShowWarningMessages>
     <SpaceMovesDown>True</SpaceMovesDown>
-    <DirBrackets>True</DirBrackets>
+    <DirBrackets>False</DirBrackets>
     <InplaceRename>False</InplaceRename>
     <InplaceRenameButton>True</InplaceRenameButton>
     <DblClickToParent>False</DblClickToParent>
@@ -570,7 +570,7 @@
     <PreviewVisible>False</PreviewVisible>
     <ImageStretch>False</ImageStretch>
     <ImageExifRotate>True</ImageExifRotate>
-    <ImageStretchLargeOnly>True</ImageStretchLargeOnly>
+    <ImageStretchLargeOnly>False</ImageStretchLargeOnly>
     <ImageShowTransparency>False</ImageShowTransparency>
     <ImageCenter>True</ImageCenter>
     <CopyMovePath1/>

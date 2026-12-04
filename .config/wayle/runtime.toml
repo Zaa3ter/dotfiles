@@ -1,3 +1,6 @@
+[general]
+font-mono = "IBM Plex Mono"
+
 [bar]
 scale = 0.800000011920929
 padding = 0.30000001192092896
@@ -17,6 +20,7 @@ left = [
 center = [
     "notifications",
     "clock",
+    "keybind-mode",
 ]
 right = [
     "media",
@@ -27,6 +31,9 @@ right = [
     "network",
     "systray",
 ]
+
+[styling]
+scale = 1.0
 
 [styling.palette]
 bg = "#11111b"
@@ -53,6 +60,9 @@ label-color = "fg-default"
 show-special = false
 workspace-padding = 1.0
 occupied-color = "fg-default"
+
+[modules.keybind-mode]
+auto-hide = true
 
 [modules.media]
 format = "{{ title }}"

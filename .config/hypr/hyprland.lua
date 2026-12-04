@@ -30,7 +30,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal    = "foot"
 local fileManager = "foot yazi"
-local menu        = "rofi -show drun"
+-- local menu        = "rofi -show drun"
 local scripts     = "~/app/scripts/"
 
 
@@ -56,20 +56,18 @@ hl.on("hyprland.start", function()
 	-- hl.exec_cmd("wayle wallpaper set ~/media/pictures/backgrounds/503638ldsdl.jpg")
 	hl.exec_cmd("fcitx5 -dr")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
-	-- hl.exec_cmd("swayidle -w timeout 300 'swaylock -f -c 000000' before-sleep 'swaylock -f -c 000000'")
-	-- hl.exec_cmd(
-	-- 	"swayidle -w timeout 100 'brightnessctl set 10%' resume 'brightnessctl set 100%' timeout 150 'loginctl lock-session' timeout 330 'hyprctl dispatch 'hl.dsp.dpms({ action = \"disable\" })'' resume 'hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })'' timeout 600 'systemctl suspend' before-sleep 'loginctl lock-session' lock 'swaylock -f -c 000000'")
-	hl.exec_cmd([[
-		swayidle -w \
-			timeout 100 'brightnessctl set 10%' \
-			resume 'brightnessctl set 100%' \
-			timeout 150 'loginctl lock-session' \
-			timeout 330 'hyprctl dispatch dpms off' \
-			resume 'hyprctl dispatch dpms on' \
-			timeout 600 'systemctl suspend' \
-			before-sleep 'loginctl lock-session' \
-			lock 'swaylock -f -c 282a36'
-	]])
+	hl.exec_cmd("hypridle")
+	-- hl.exec_cmd([[
+	-- 	swayidle -w \
+	-- 		timeout 100 'brightnessctl set 10%' \
+	-- 		resume 'brightnessctl set 100%' \
+	-- 		timeout 150 'loginctl lock-session' \
+	-- 		timeout 330 'hyprctl dispatch dpms off' \
+	-- 		resume 'hyprctl dispatch dpms on' \
+	-- 		timeout 600 'systemctl suspend' \
+	-- 		before-sleep 'loginctl lock-session' \
+	-- 		lock 'swaylock -f -c 282a36'
+	-- ]])
 	-- hl.exec_cmd("xfce4-power-manager")
 end)
 
@@ -84,6 +82,7 @@ end)
 -- hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("XCURSOR_THEME", "LyraQ-cursors")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_QPA_PLATFORMTHEME_QT6", "qt6ct")
 hl.env("TERMINAL", terminal)
 hl.env("GDK_SCALE", "1")
 hl.env("GDK_DPI_SCALE", "1")
@@ -229,8 +228,8 @@ hl.config({
 	},
 	scrolling = {
 		fullscreen_on_one_column = false,
-		column_width = 1.0,
-		focus_fit_method = 0
+		column_width = 0.98,
+		focus_fit_method = 1
 	},
 })
 
@@ -296,14 +295,15 @@ local Mod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(Mod .. " + Return", hl.dsp.exec_cmd(terminal))
-hl.bind(Mod .. " + Delete", hl.dsp.window.close())
+hl.bind(Mod .. " + BackSlash", hl.dsp.window.close())
 hl.bind(Mod .. " + SHIFT + E",
 	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind("XF86PowerOff", hl.dsp.exec_cmd(scripts .. "power-menu.sh"))
 hl.bind(Mod .. " + Y", hl.dsp.exec_cmd(fileManager))
-hl.bind(Mod .. " + R", hl.dsp.window.resize())
+-- hl.bind(Mod .. " + R", hl.dsp.window.resize())
 hl.bind(Mod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(Mod .. " + Space", hl.dsp.exec_cmd(menu))
+hl.bind(Mod .. " + Space", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind(Mod .. " + G", hl.dsp.exec_cmd("rofi -show window"))
 hl.bind(Mod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(Mod .. " + TAB", function()
 	local layouts = { "scrolling", "master" }
@@ -334,7 +334,7 @@ end)
 
 -- Switch to a submap called `resize`.
 hl.bind(Mod .. " + R", function()
-	hl.exec_cmd("notify-send RESIZE")
+	-- hl.exec_cmd("notify-send RESIZE")
 	hl.dispatch(hl.dsp.submap("resize"))
 end)
 
@@ -352,11 +352,12 @@ hl.define_submap("resize", function()
 	hl.bind(Mod .. " + R", hl.dsp.submap("reset"))
 end)
 
-local touchpadEnabled = true
-hl.bind(Mod .. "+ T", function()
-	touchpadEnabled = not touchpadEnabled
-	hl.device({ name = "syna3602:00-0911:5288", enabled = touchpadEnabled }) end
-)
+-- local touchpadEnabled = true
+-- hl.bind(Mod .. "+ T", function()
+-- 	touchpadEnabled = not touchpadEnabled
+-- 	hl.device({ name = "syna3602:00-0911:5288", enabled = touchpadEnabled })
+-- end
+-- )
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 
@@ -372,9 +373,10 @@ hl.bind(Mod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind(Mod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 hl.bind(Mod .. " + period", hl.dsp.window.center({ action = "toggle" }))
 hl.bind(Mod .. " + D", hl.dsp.window.cycle_next())
-hl.bind(Mod .. " + G", hl.dsp.window.pin({ action = "toggle" }))
+-- hl.bind(Mod .. " + G", hl.dsp.window.pin({ action = "toggle" }))
 
 -- apps
+hl.bind(Mod .. " + N", hl.dsp.exec_cmd(terminal .. " --class nmrs-popup -e nmrs-tui"))
 hl.bind(Mod .. " + P", hl.dsp.exec_cmd(scripts .. "cliphist.sh sel"))
 hl.bind(Mod .. " + C", hl.dsp.exec_cmd(scripts .. "cliphist.sh copy"))
 hl.bind(" Print ", hl.dsp.exec_cmd("flameshot gui"))
@@ -465,7 +467,8 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "zenity" },
+	match = { class = ".*popup.*" },
+	center = true,
 	float = true,
 })
 -- Layer rules also return a handle.

@@ -10,7 +10,7 @@ vim.lsp.config('*', {
 vim.lsp.config('clangd', {
 	cmd = {
 		"clangd",
-		"--fallback-style='{BasedOnStyle:  WebKit, TabWidth: 4, IndentWidth: 4, UseTab: Always}'"
+		'--fallback-style="{BasedOnStyle: LLVM, BreakBeforeBraces: Attach, UseTab: Always, TabWidth: 4, IndentWidth: 4, ColumnLimit: 100}"'
 	}
 })
 

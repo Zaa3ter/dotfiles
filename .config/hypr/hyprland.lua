@@ -34,6 +34,24 @@ local fileManager = "foot yazi"
 local scripts     = "~/app/scripts/"
 
 
+-- hl.env("XCURSOR_SIZE", "24")
+-- hl.env("HYPRCURSOR_SIZE", "24")
+hl.env("XCURSOR_THEME", "LyraQ-cursors")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_QPA_PLATFORMTHEME_QT6", "qt6ct")
+hl.env("TERMINAL", terminal)
+hl.env("GDK_SCALE", "1")
+hl.env("GDK_DPI_SCALE", "1")
+hl.env("EDITOR", "nvim")
+hl.env("VISUAL", "nvim")
+hl.env("XDG_CACHE_HOME", "/home/zaater/.local/cache")
+hl.env("XDG_DATA_HOME", "/home/zaater/.local/share")
+hl.env("XDG_CONFIG_HOME", "/home/zaater/.config")
+hl.env("XDG_STATE_HOME", "/home/zaater/.local/state")
+hl.env("GOPATH", "/home/zaater/.local/go")
+hl.env("PATH", os.getenv("PATH") .. ":" .. os.getenv("GOPATH") .. "/bin")
+hl.env("PATH", os.getenv("PATH") .. ":" .. os.getenv("HOME") .. "/.local/bin")
+
 -------------------
 ---- AUTOSTART ----
 -------------------
@@ -77,24 +95,6 @@ end)
 -------------------------------
 
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
-
--- hl.env("XCURSOR_SIZE", "24")
--- hl.env("HYPRCURSOR_SIZE", "24")
-hl.env("XCURSOR_THEME", "LyraQ-cursors")
-hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
-hl.env("QT_QPA_PLATFORMTHEME_QT6", "qt6ct")
-hl.env("TERMINAL", terminal)
-hl.env("GDK_SCALE", "1")
-hl.env("GDK_DPI_SCALE", "1")
-hl.env("EDITOR", "nvim")
-hl.env("VISUAL", "nvim")
-hl.env("XDG_CACHE_HOME", "/home/zaater/.local/cache")
-hl.env("XDG_DATA_HOME", "/home/zaater/.local/share")
-hl.env("XDG_CONFIG_HOME", "/home/zaater/.config")
-hl.env("XDG_STATE_HOME", "/home/zaater/.local/state")
-hl.env("GOPATH", "/home/zaater/.local/go")
-hl.env("PATH", os.getenv("PATH") .. ":" .. os.getenv("GOPATH") .. "/bin")
-hl.env("PATH", os.getenv("PATH") .. ":" .. os.getenv("HOME") .. "/.local/bin")
 
 
 -----------------------
@@ -470,6 +470,7 @@ hl.window_rule({
 	match = { class = ".*popup.*" },
 	center = true,
 	float = true,
+	pin = true,
 })
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({

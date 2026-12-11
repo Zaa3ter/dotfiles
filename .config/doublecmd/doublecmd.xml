@@ -160,7 +160,7 @@
     <Position Save="True">
       <Left>80</Left>
       <Top>48</Top>
-      <Width>683</Width>
+      <Width>1366</Width>
       <Height>743</Height>
       <PixelsPerInch>96</PixelsPerInch>
       <Maximized>True</Maximized>
@@ -216,7 +216,7 @@
     <ColumnsTitleLikeValues>False</ColumnsTitleLikeValues>
     <CutTextToColumnWidth>True</CutTextToColumnWidth>
     <ExtendCellWidth>False</ExtendCellWidth>
-    <ShowSystemFiles>False</ShowSystemFiles>
+    <ShowSystemFiles>True</ShowSystemFiles>
     <ListFilesInThread>True</ListFilesInThread>
     <LoadIconsSeparately>True</LoadIconsSeparately>
     <DelayLoadingTabs>True</DelayLoadingTabs>

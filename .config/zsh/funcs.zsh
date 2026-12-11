@@ -26,9 +26,9 @@ sub-shell() {
 zle -N sub-shell
 bindkey '^o' sub-shell
 
-fuck(){
-	sudo $(fc -ln -1)
-}
+# fuck(){
+# 	sudo $(fc -ln -1)
+# }
 
 syncd() {
 	rsync -Pavh  --update\

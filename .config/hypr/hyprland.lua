@@ -376,7 +376,7 @@ hl.bind(Mod .. " + D", hl.dsp.window.cycle_next())
 -- hl.bind(Mod .. " + G", hl.dsp.window.pin({ action = "toggle" }))
 
 -- apps
-hl.bind(Mod .. " + N", hl.dsp.exec_cmd(terminal .. " --class nmrs-popup -e nmrs-tui"))
+hl.bind(Mod .. " + N", hl.dsp.exec_cmd(terminal .. " --class nmrs-popup -e sh -c 'pkill nmrs-tui || nmrs-tui'"))
 hl.bind(Mod .. " + P", hl.dsp.exec_cmd(scripts .. "cliphist.sh sel"))
 hl.bind(Mod .. " + C", hl.dsp.exec_cmd(scripts .. "cliphist.sh copy"))
 hl.bind(" Print ", hl.dsp.exec_cmd("flameshot gui"))

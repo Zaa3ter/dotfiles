@@ -2,11 +2,21 @@
 <doublecmd>
   <History>
     <Navigation>
-      <Item Value="/home/zaater/.config/fcitx5/"/>
+      <Item Value="/home/zaater/.adobe/"/>
+      <Item Value="/home/zaater/"/>
       <Item Value="/home/zaater/doc/"/>
       <Item Value="/home/zaater/doc/notes/"/>
+      <Item Value="/home/zaater/doc/notes/archive/"/>
+      <Item Value="/home/zaater/doc/notes/trash/"/>
+      <Item Value="/home/zaater/doc/notes/.zennotes/"/>
+      <Item Value="/home/zaater/doc/notes/.zennotes/note-metadata/"/>
+      <Item Value="/home/zaater/doc/notes/.zennotes/note-metadata/trash/"/>
+      <Item Value="/home/zaater/doc/notes/.zennotes/note-metadata/quick/"/>
+      <Item Value="/home/zaater/doc/notes/.zennotes/note-metadata/inbox/"/>
+      <Item Value="/home/zaater/doc/notes/quick/"/>
       <Item Value="/home/zaater/doc/notes/inbox/"/>
-      <Item Value="/home/zaater/"/>
+      <Item Value="/home/zaater/.config/"/>
+      <Item Value="/home/zaater/.config/fcitx5/"/>
       <Item Value="/home/"/>
       <Item Value="/home/zaater/media/"/>
       <Item Value="/home/zaater/downloads/"/>

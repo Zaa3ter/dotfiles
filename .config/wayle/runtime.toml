@@ -3,6 +3,7 @@ scale = 0.800000011920929
 padding = 0.20000000298023224
 padding-ends = 0.20000000298023224
 module-gap = 0.30000001192092896
+layer = "background"
 bg = "transparent"
 button-label-weight = "bold"
 
